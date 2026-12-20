@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f9eafa">
+
+    <title>La sorpresa comienza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../estilos/general.css">
+    <link rel="stylesheet" href="../estilos/cuenta-regresiva.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="glow glow-blue"></div>
+        <div class="glow glow-pink"></div>
+        <div class="glow glow-center"></div>
+    </div>
+
+    <!-- Decoraciones -->
+    <div class="count-decoration count-star-one">✧</div>
+    <div class="count-decoration count-heart-one">♡</div>
+    <div class="count-decoration count-star-two">✦</div>
+    <div class="count-decoration count-heart-two">♡</div>
+    <div class="count-decoration count-star-three">⋆</div>
+    <div class="count-decoration count-star-four">✧</div>
+
+    <main class="countdown-screen">
+
+        <div class="countdown-content">
+
+            <p class="countdown-label">
+                <span></span>
+                UN INSTANTE MUY ESPECIAL
+                <span></span>
+            </p>
+
+            <h1 class="countdown-message">
+                La espera está por terminar...
+            </h1>
+
+            <div class="number-container">
+                <div class="number-glow"></div>
+                <span id="countdown-number">3</span>
+            </div>
+
+            <p class="countdown-subtitle">
+                Prepárate para descubrir
+                <span>una sorpresa llena de amor.</span>
+            </p>
+
+            <div class="countdown-heart">♡</div>
+
+        </div>
+
+    </main>
+
+    <audio id="musica-fondo" loop preload="auto">
+    <source src="../audio/beautiful-boy.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="../scripts/navegacion.js"></script>
+    <script src="../scripts/efectos.js"></script>
+    <script src="../scripts/musica-frame.js"></script>
+    <script src="../scripts/decoraciones.js"></script>
+
+</body>
+</html>

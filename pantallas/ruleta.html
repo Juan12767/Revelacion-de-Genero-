@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f9eafa">
+
+    <title>La gran sorpresa | Gender Reveal</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../estilos/general.css">
+    <link rel="stylesheet" href="../estilos/ruleta.css">
+</head>
+
+<body>
+
+    <!-- Fondo ambiental -->
+    <div class="background">
+        <div class="glow glow-blue"></div>
+        <div class="glow glow-pink"></div>
+        <div class="glow glow-center"></div>
+    </div>
+
+    <!-- Decoraciones flotantes -->
+    <div class="roulette-decoration star-one">✧</div>
+    <div class="roulette-decoration heart-one">♡</div>
+    <div class="roulette-decoration star-two">✦</div>
+    <div class="roulette-decoration heart-two">♡</div>
+    <div class="roulette-decoration star-three">✧</div>
+    <div class="roulette-decoration star-four">⋆</div>
+    <div class="roulette-decoration heart-three">♡</div>
+    <div class="roulette-decoration star-five">✦</div>
+
+    <main class="roulette-screen">
+
+        <div class="roulette-content">
+
+            <!-- Encabezado -->
+            <div class="roulette-label">
+                <span></span>
+                EL MOMENTO HA LLEGADO
+                <span></span>
+            </div>
+
+            <h1 class="roulette-title">
+                ¿Qué sorpresa
+                <span>nos espera?</span>
+            </h1>
+
+            <p class="roulette-description">
+                Un pequeño giro nos acercará a descubrir
+                una gran historia de amor.
+            </p>
+
+            <!-- Separador -->
+            <div class="roulette-divider">
+                <span></span>
+                <span>♡</span>
+                <span></span>
+            </div>
+
+            <!-- Ruleta -->
+            <div class="wheel-container">
+
+                <div class="wheel-outer-glow"></div>
+
+                <div class="wheel-pointer">
+                    <span></span>
+                </div>
+
+                <div class="wheel" id="wheel">
+
+                    <span class="wheel-text" style="--angle: 18deg;">NIÑA</span>
+                    <span class="wheel-text" style="--angle: 54deg;">NIÑO</span>
+                    <span class="wheel-text" style="--angle: 90deg;">NIÑA</span>
+                    <span class="wheel-text" style="--angle: 126deg;">NIÑO</span>
+                    <span class="wheel-text" style="--angle: 162deg;">NIÑA</span>
+                    <span class="wheel-text" style="--angle: 198deg;">NIÑO</span>
+                    <span class="wheel-text" style="--angle: 234deg;">NIÑA</span>
+                    <span class="wheel-text" style="--angle: 270deg;">NIÑO</span>
+                    <span class="wheel-text" style="--angle: 306deg;">NIÑA</span>
+                    <span class="wheel-text" style="--angle: 342deg;">NIÑO</span>
+
+                    <div class="wheel-center">
+                        <span>♡</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Botón -->
+            <button id="spin-button" class="spin-button">
+                <span class="spin-icon">✧</span>
+                <span class="spin-button-text">Girar la ruleta</span>
+                <span class="spin-icon">✧</span>
+            </button>
+
+            <p id="spin-message" class="spin-message">
+                Una sola oportunidad, una sorpresa para siempre ♡
+            </p>
+
+            <div class="roulette-footer">
+                CON TODO EL AMOR DEL MUNDO
+                <span>♡</span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <audio id="musica-fondo" loop preload="auto">
+    <source src="../audio/beautiful-boy.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="../scripts/navegacion.js"></script>
+    <script src="../scripts/ruleta.js"></script>
+    <script src="../scripts/musica-frame.js"></script>>
+    <script src="../scripts/decoraciones.js"></script>
+
+</body>
+</html>

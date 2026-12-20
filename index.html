@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una hermosa sorpresa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        #experiencia {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio id="musica-fondo" loop preload="auto">
+        <source src="audio/beautiful-boy.mp3" type="audio/mpeg">
+    </audio>
+
+    <iframe
+        id="experiencia"
+        src="pantallas/bienvenida.html"
+        title="Experiencia de revelación">
+    </iframe>
+
+    <script>
+        const musica = document.getElementById("musica-fondo");
+
+        musica.volume = 0.25;
+        musica.loop = true;
+
+        let musicaIniciada = false;
+
+        window.iniciarMusica = function () {
+            if (musicaIniciada) return;
+
+            musica.play()
+                .then(() => {
+                    musicaIniciada = true;
+                })
+                .catch(() => {
+                    musicaIniciada = false;
+                });
+        };
+    </script>
+
+</body>
+</html>
